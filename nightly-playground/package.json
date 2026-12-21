@@ -26,7 +26,7 @@
     "@opensearch-project/opensearch-cluster-cdk": "1.4.1",
     "@types/babel__traverse": "^7.18.2",
     "@typescript-eslint/eslint-plugin": "^4.31.1",
-    "@typescript-eslint/parser": "^4.31.1",
+    "@typescript-eslint/parser": "^5.0.0",
     "aws-cdk-lib": "2.139.0",
     "constructs": "^10.0.0",
     "eslint": "^7.32.0",
